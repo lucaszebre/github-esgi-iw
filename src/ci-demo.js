@@ -1,5 +1,5 @@
-// Demo file: intentionally contains a lint error to show CI catching it.
+// Demo file: fixed version — passes ESLint, so CI turns green.
 export function ciDemo() {
-  const unusedVariable = 42 // no-unused-vars → ESLint error
-  return 'ci demo'
+  const value = 42
+  return `ci demo: ${value}`
 }
