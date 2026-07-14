@@ -1,0 +1,5 @@
+echo "Running ESLint before commit..."
+npm run lint || {
+  echo "❌ Lint failed — commit aborted. Fix the errors above and retry."
+  exit 1
+}
